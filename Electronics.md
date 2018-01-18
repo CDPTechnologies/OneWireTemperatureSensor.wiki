@@ -1,0 +1,1 @@
+![](https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131550.jpg)
