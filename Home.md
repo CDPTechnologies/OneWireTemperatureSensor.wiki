@@ -1,0 +1,14 @@
+![](https://camo.githubusercontent.com/e05b4c0c69e2f430f6f3ce60e57c60a8a49fb4db/687474703a2f2f63647073747564696f2e636f6d2f5573657266696c65732f55706c6f61642f696d616765732f6c6f676f2e706e67)
+
+Welcome to the OneWireTemperatureSensor wiki!
+
+# Introduction
+The goal of this project is to serve as an example for how you can use the [OneWireIO library](https://github.com/CDPTechnologies/OneWireIO) to read sensor values off of sensors using the [1-Wire protocol](https://en.wikipedia.org/wiki/1-Wire).
+
+This is a preview of what the GUI looks like:
+
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131453.jpg" width="400" />
+
+Here you can see the raspberry pi conencted to the two sensors:
+
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131550.jpg" width="400" />
