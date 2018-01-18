@@ -11,6 +11,8 @@ The OneWireIO library will need us to specify the sensorid of the sensor that we
 ![](https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/cdpstudio_2018-01-18_12-15-31.png)
 The ID of the sensor can be found in the raspberry pi by doing the following:
 ![](https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/pi_get_sensorid.png)
-cd sys/bus/w1/devices
-ls
+
+* cd sys/bus/w1/devices
+* ls
+
 This will list out one or more sensor id's, the id's start with 28-0415xxxxxx for the DS18B20
