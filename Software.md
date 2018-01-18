@@ -6,3 +6,11 @@ If you wish, you can then take the Dashboard folder out of OneWireTemperatureSen
 # In CDP Studio
 "Right click the systems pane and click load project" or "click file->open file or project" or click "ctrl+o". In the "open file" menu, locate the "Dashboard\Dashboard.pro" file and open this. Do the same for the "OneWireIO\OneWireIO.pro" file.
 
+# Reading the sensors
+The OneWireIO library will need us to specify the sensorid of the sensor that we wish to read:
+![](https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/cdpstudio_2018-01-18_12-15-31.png)
+The ID of the sensor can be found in the raspberry pi by doing the following:
+![](https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/pi_get_sensorid.png)
+cd sys/bus/w1/devices
+ls
+This will list out one or more sensor id's, the id's start with 28-0415xxxxxx for the DS18B20
