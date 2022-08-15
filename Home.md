@@ -9,6 +9,6 @@ This is a preview of what the GUI looks like:
 
 <img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131453.jpg" width="400" />
 
-Here you can see the raspberry pi conencted to the two sensors:
+Here you can see the raspberry pi connected to the two sensors:
 
 <img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131550.jpg" width="400" />
