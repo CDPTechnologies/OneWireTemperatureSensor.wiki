@@ -9,7 +9,7 @@ OneWireIO uses the Raspberry Pi [1-WIRE bus interface](https://pinout.xyz/pinout
 
 `dtoverlay=w1-gpio,gpiopin=x`
 
-, where is is GPIO number used.
+, where `x` is is GPIO number used.
 
 The OneWireTemperatureSensor app is can be read unlimited number of sensors from the Raspberry Pi 1-WIRE bus.
 Temperature sensors should be connected to Raspberry Pi like is shown in the following diagram:
