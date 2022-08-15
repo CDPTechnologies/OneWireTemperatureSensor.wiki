@@ -28,6 +28,6 @@ After all sensors connected and you should list the sensors that your Raspberry 
 <img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/pi_get_sensorid.png" width="800" />
 
 Listed SensorId-s should be configured to the DashboardApp.OneWireIOServer component to OneWireSensor1 and OneWireSensor2, like is shown in the example screenshot:
-<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/configuring_sensorid.png" width="800" />
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/configure_sensorid.png" width="800" />
 
 
