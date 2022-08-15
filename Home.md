@@ -5,7 +5,7 @@ Welcome to the OneWireTemperatureSensor wiki!
 # Introduction
 The goal of this project is to serve as an example for how you can use the [OneWireIO library](https://github.com/CDPTechnologies/OneWireIO) to read sensor values off of sensors using the [1-Wire protocol](https://en.wikipedia.org/wiki/1-Wire).
 
-OneWireIO uses the Raspberry Pi [1-WIRE bus interface](https://pinout.xyz/pinout/1_wire#). You need to enable the one-wire interface by addint the following line to /boot/config.txt, before rebooting your Pi:     
+OneWireIO uses the Raspberry Pi [1-WIRE bus interface](https://pinout.xyz/pinout/1_wire#). You need to enable the interface by adding the following line to Raspberry Pi /boot/config.txt, before rebooting your Pi:     
 
 `dtoverlay=w1-gpio,gpiopin=x`
 
