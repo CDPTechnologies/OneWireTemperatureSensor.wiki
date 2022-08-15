@@ -5,6 +5,7 @@ The goal of this project is to serve as an example for how you can use the [OneW
 
 This is a preview of what the OneWireTemperatureSensor GUI looks like:
 
+
 <img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131453.jpg" width="800" />
 
 # Connecting Sensors and Configuring the Application
