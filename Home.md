@@ -5,10 +5,17 @@ Welcome to the OneWireTemperatureSensor wiki!
 # Introduction
 The goal of this project is to serve as an example for how you can use the [OneWireIO library](https://github.com/CDPTechnologies/OneWireIO) to read sensor values off of sensors using the [1-Wire protocol](https://en.wikipedia.org/wiki/1-Wire).
 
+OneWireIO uses the Raspberry PI [1-WIRE bus interface](https://pinout.xyz/pinout/1_wire#). You need to enable the one-wire interface by addint the following line to /boot/config.txt, before rebooting your Pi:     
+`dtoverlay=w1-gpio,gpiopin=x`
+
+The OneWireTemperatureSensor app is can be read unlimited number ow temperature sensors from the Raspberry PI 1-WIRE bus.
+Temperature sensors should be connected like is shown in the following diagram:
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/diagram.jpg" width="800" />
+
 This is a preview of what the GUI looks like:
 
-<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131453.jpg" width="400" />
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131453.jpg" width="800" />
 
 Here you can see the raspberry pi connected to the two sensors:
 
-<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131550.jpg" width="400" />
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131550.jpg" width="800" />
