@@ -19,6 +19,10 @@ Here you can see the photo example how the sensors are connected using test brea
 
 <img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131550.jpg" width="800" />
 
+After sensors connected and you should list the sensors that your Raspberry Pi has discovered via all 1-Wire buses, using command
+`ls /sys/bus/w1/devices/`, like is shown in the example screenshot:
+<img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/pi_get_sensorid.png" width="800" />
+
 This is a preview of what the OneWireTemperatureSensor GUI looks like:
 
 <img src="https://github.com/CDPTechnologies/OneWireTemperatureSensor/raw/master/img/20180118_131453.jpg" width="800" />
